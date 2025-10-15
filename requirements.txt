@@ -1,0 +1,16 @@
+Flask==3.0.0
+requests==2.31.0
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.8.2
+plotly>=5.18.0
+pylint==3.0.3
+radon==6.0.1
+gitpython==3.1.40
+PyGithub==2.1.1
+python-dotenv==1.0.0
+Werkzeug==3.0.1
+Jinja2==3.1.2
+markdown==3.5.1
+beautifulsoup4==4.12.2
+PyYAML==6.0.1
